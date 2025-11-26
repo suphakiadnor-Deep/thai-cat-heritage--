@@ -1,0 +1,7 @@
+{
+  "name": "Thai Cat Heritage (มรดกแมวไทย)",
+  "description": "An interactive encyclopedia of Thai cat breeds powered by Gemini AI. Explore history, characteristics, and generate AI art of traditional Thai cats.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
